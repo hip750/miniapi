@@ -12,7 +12,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
 @RestController
-@RequestMapping("/items")
+@RequestMapping("/api/v1/items")
 @Validated
 public class ItemController {
     private final Map<Long, Item> db = new ConcurrentHashMap<>();
